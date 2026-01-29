@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Favicon link -->
+    <link rel="shortcut icon" href="./assets/favicon.png" type="image/x-icon">
+    <!-- Css link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font awesome link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Owl slider Css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!-- bootsrap cdn CSS link. -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>IDEAS</title>
+</head>
+
+<body>
+    <!--Navbar Start-->
+    <nav class="navbar navbar-expand-xl container-fluid">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html"><img src="./assets/logo.png" alt="" width="200"
+                    height="50"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar"
+                aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="offcanvasNavbarLabel"><img src="./assets/logo.png" alt=""
+                            width="200" height="50"></h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-center flex-grow-1 gap-3">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">SALE</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">WINTER EDIT</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">READY TO WEAR</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">MEN</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">IDEAS HOME</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">UNSTITCHED</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">UNSTITCHED</a>
+                        </li>
+
+                    </ul>
+                    <a href="./cart.html" class="pt-2 nav-a"><i class="fa-solid fa-cart-shopping fa-xl"></i></a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+    <!-- Section 01 -->
+    <section class="container-fluid">
+        <div class="container">
+            <div class="row mt-2">
+                <div class="col-lg-6 col-12 justify-content-center d-flex gap-4">
+                    <div class="mt-4">
+                        <div class="box">
+                            <a onclick="document.getElementById('img').src = './assets/Womens/01.png'">
+                                <img src="./assets/Womens/01.png" class="img-fluid" alt="">
+                            </a>
+                        </div>
+                        <div class="box pt-4 mt-5">
+                            <a onclick="document.getElementById('img').src = './assets/Womens/product-one/01.png'">
+                                <img src="./assets/Womens/product-one/01.png" class="img-fluid" alt="">
+                            </a>
+                        </div>
+                        <div class="box pt-5 mt-5">
+                            <a onclick="document.getElementById('img').src = './assets/Womens/product-one/02.png'">
+                                <img src="./assets/Womens/product-one/02.png" class="img-fluid" alt="">
+                            </a>
+                        </div>
+                    </div>
+                    <img src="./assets/Womens/01.png" id="img" style="height: 500px;" class="img-fluid rounded-3"
+                        alt="">
+                </div>
+                <div class="col-lg-6 col-12 pr mt-4 ">
+                    <div class="d-flex align-items-center justify-content-between mt-4">
+                        <h2>
+                            3 Piece Sequins
+                        </h2>
+                        <div class="counter gap-2">
+                            <button class="px-2 py-0" onclick="Increase()">+</button>
+                            <p id="count" class="mt-2">1</p>
+                            <button class="px-2 py-0" onclick="Decrease()">-</button>
+                        </div>
+                    </div>
+                    <h2>
+                        Embroidered Lawn Suit with Chiffon Dupatta PM-62020
+                    </h2>
+                    <hr>
+                    <h6 class="d-flex justify-content-between align-items-center">Product Description
+                        <span class="gap-2">
+                            <button id="Open" class="bg-transparent border-0 fs-4 ">+</button>
+
+                            <button id="Close" class="bg-transparent border-0 fs-4 ">-</button>
+                        </span>
+                    </h6>
+                    <ul class="description" id="text">
+                        <li>Sequins Embroidered Chiffon Dupatta – 2.50 Meters</li>
+                        <li>Sequins Embroidered Lawn Shirt Front & Sleeves. Dyed Lawn Back – 3.00 Meters</li>
+                        <li>Dyed Trouser – 1.75 Meters</li>
+                    </ul>
+                    <hr>
+                    <div class="justify-content-center d-flex mt-5">
+                        <button class="px-5 py-2 btn main-cart" id="Cart" onclick="addToCart()">
+                            <i class="fa-solid fa-cart-shopping fa-lg"></i> Add To Cart | Rs.12,990
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-----SECTION 02 -------->
+    <section class="container-fluid my-5 mt-5">
+        <div class="container">
+            <h2 class="semi-heading text-center mt-5">
+                Relat<span>ed P</span>roducts
+            </h2>
+
+            <div class="row">
+                <div class="col-lg-4 col-sm-6 col-12 mt-4">
+                    <div>
+                        <a href="" class="card">
+                            <img src="./assets/Womens/02.png" class="img-fluid" alt="">
+                        </a>
+                        <p class="mt-3 d-flex justify-content-between px-2">
+                            <span class="new">New</span>
+                            <button class="cart btn" onclick="ModalOpen()">Add to Cart <i
+                                    class="fa-solid fa-bag-shopping"></i></button>
+                        </p>
+                        <a href="" class="text-decoration-none">
+                            <p class="px-2 detail">
+                                3 Piece Sequins Embroidered Lawn Suit with Chiffon Dupatta PM-62023 <br>
+                                Rs.12,990
+                            </p>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-sm-6 col-12 mt-4">
+                    <div>
+                        <a href="" class="card">
+                            <img src="./assets/Womens/03.png" class="img-fluid" alt="">
+                        </a>
+                        <p class="mt-3 d-flex justify-content-between px-2">
+                            <span class="new">New</span>
+                            <button class="cart btn" onclick="ModalOpen()">Add to Cart <i
+                                    class="fa-solid fa-bag-shopping"></i></button>
+                        </p>
+                        <a href="" class="text-decoration-none">
+                            <p class="px-2 detail">
+                                3 Piece Sequins Embroidered Lawn Suit with Chiffon Dupatta PM-62023 <br>
+                                Rs.12,990
+                            </p>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-sm-6 col-12 mt-4">
+                    <div>
+                        <a href="" class="card">
+                            <img src="./assets/Womens/04.png" class="img-fluid" alt="">
+                        </a>
+                        <p class="mt-3 d-flex justify-content-between px-2">
+                            <span class="new">New</span>
+                            <button class="cart btn" onclick="ModalOpen()">Add to Cart <i
+                                    class="fa-solid fa-bag-shopping"></i></button>
+                        </p>
+                        <a href="" class="text-decoration-none">
+                            <p class="px-2 detail">
+                                3 Piece Sequins Embroidered Lawn Suit with Chiffon Dupatta PM-62023 <br>
+                                Rs.12,990
+                            </p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Start -->
+    <div class="main-div" id="modal">
+        <div class="inner-box">
+            <h2 class="semi-heading">
+                Items Added to your Cart
+            </h2>
+            <a href="./cart.html" class="text-decoration-none">
+                <button class="btn px-4 mt-3">Check Out</button>
+            </a>
+            <button class="btn px-5 mt-3" id="cancel">Close</button>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="container-fluid mt-5 py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-xl-3 col-lg-6 col-12 mt-4">
+                    <ul>
+                        <li>
+                            <h6>MY ACCOUNT</h6>
+                        </li>
+                        <li>
+                            <a href="">LOGIN</a>
+                        </li>
+                        <li>
+                            <a href="">CREATE ACCOUNT</a>
+                        </li>
+                        <li>
+                            <a href="">ACCOUNT INFO</a>
+                        </li>
+                        <li>
+                            <a href="">ORDER HISTORY</a>
+                        </li>
+                        <li>
+                            <a href="">ORDER TRACKING</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-xl-3 col-lg-6 col-12 mt-4">
+                    <ul>
+                        <li>
+                            <h6>Customer Care</h6>
+                        </li>
+                        <li>
+                            <a href="">Return & Exchange Policy</a>
+                        </li>
+                        <li>
+                            <a href="">Shipping Policy</a>
+                        </li>
+                        <li>
+                            <a href="">Privacy Policy</a>
+                        </li>
+                        <li>
+                            <a href="">Baadmay User Manual</a>
+                        </li>
+                        <li>
+                            <a href="">Faqs</a>
+                        </li>
+                        <li>
+                            <a href="">Store Locator</a>
+                        </li>
+                        <li>
+                            <a href="">Contact</a>
+                        </li>
+                        <li>
+                            <a href="">Blogs</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-xl-3 col-lg-6 col-12 mt-4">
+                    <ul>
+                        <li>
+                            <h6>FIND US ON</h6>
+                        </li>
+                        <li>
+                            <a href="">FACEBOOK</a>
+                        </li>
+                        <li>
+                            <a href="">INSTAGRAM</a>
+                        </li>
+                        <li>
+                            <a href="">WHATSAPP</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-xl-3 col-lg-6 col-12 mt-4">
+                    <h6>Signup for ideas newsletter</h6>
+                    <p>By entering your email address below, you consent to receiving our
+                        newsletter with access to our latest collections, events and initiatives.
+                        more details on this are provided in our Privacy Policy.
+                    </p>
+                    <input type="email" class="ft" placeholder="Enter your Email Address"><input type="submit"
+                        class="save p-2">
+                    <input type="number" class="ft" placeholder="Whatsapp Number"><input type="submit" value="Send"
+                        class="save py-2 px-3">
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- owl slider Js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <!-- bootsrap cdn JS link. -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+
+    <script src="./app.js"></script>
+
+</body>
+
+</html>
